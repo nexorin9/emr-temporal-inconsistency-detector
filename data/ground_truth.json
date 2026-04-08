@@ -1,0 +1,82 @@
+{
+  "total_patients": 50,
+  "patients_with_contradictions": [
+    "P0901",
+    "P0902",
+    "P0903",
+    "P0904",
+    "P0905",
+    "P0906",
+    "P0907",
+    "P0908",
+    "P0909",
+    "P0910",
+    "P0911",
+    "P0912",
+    "P0913",
+    "P0914",
+    "P0915"
+  ],
+  "contradictions": {
+    "P0901": {
+      "type": "BILLING_BEFORE_ORDER",
+      "description": "先计费后补写：计费时间早于关联医嘱开具时间"
+    },
+    "P0902": {
+      "type": "BILLING_BEFORE_ORDER",
+      "description": "先计费后补写：计费时间早于关联医嘱开具时间"
+    },
+    "P0903": {
+      "type": "BILLING_BEFORE_ORDER",
+      "description": "先计费后补写：计费时间早于关联医嘱开具时间"
+    },
+    "P0904": {
+      "type": "BILLING_BEFORE_ORDER",
+      "description": "先计费后补写：计费时间早于关联医嘱开具时间"
+    },
+    "P0905": {
+      "type": "BILLING_BEFORE_ORDER",
+      "description": "先计费后补写：计费时间早于关联医嘱开具时间"
+    },
+    "P0906": {
+      "type": "ORDER_BEFORE_ADMISSION",
+      "description": "医嘱时间早于入院：医嘱开具时间早于患者入院时间"
+    },
+    "P0907": {
+      "type": "ORDER_BEFORE_ADMISSION",
+      "description": "医嘱时间早于入院：医嘱开具时间早于患者入院时间"
+    },
+    "P0908": {
+      "type": "ORDER_BEFORE_ADMISSION",
+      "description": "医嘱时间早于入院：医嘱开具时间早于患者入院时间"
+    },
+    "P0909": {
+      "type": "ORDER_BEFORE_ADMISSION",
+      "description": "医嘱时间早于入院：医嘱开具时间早于患者入院时间"
+    },
+    "P0910": {
+      "type": "ORDER_BEFORE_ADMISSION",
+      "description": "医嘱时间早于入院：医嘱开具时间早于患者入院时间"
+    },
+    "P0911": {
+      "type": "EMR_WRITE_BEFORE_ORDER",
+      "description": "护理记录早于医嘱：护理记录书写时间早于关联医嘱开具时间"
+    },
+    "P0912": {
+      "type": "EMR_WRITE_BEFORE_ORDER",
+      "description": "护理记录早于医嘱：护理记录书写时间早于关联医嘱开具时间"
+    },
+    "P0913": {
+      "type": "EMR_WRITE_BEFORE_ORDER",
+      "description": "护理记录早于医嘱：护理记录书写时间早于关联医嘱开具时间"
+    },
+    "P0914": {
+      "type": "EMR_WRITE_BEFORE_ORDER",
+      "description": "护理记录早于医嘱：护理记录书写时间早于关联医嘱开具时间"
+    },
+    "P0915": {
+      "type": "EMR_WRITE_BEFORE_ORDER",
+      "description": "护理记录早于医嘱：护理记录书写时间早于关联医嘱开具时间"
+    }
+  }
+}
